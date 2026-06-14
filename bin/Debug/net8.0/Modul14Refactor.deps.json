@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Modul14Refactor/1.0.0": {
+        "runtime": {
+          "Modul14Refactor.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Modul14Refactor/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
